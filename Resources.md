@@ -1,0 +1,2 @@
+- [Humanities Data Curation](https://docs.google.com/presentation/d/1J6vA6dfTMA8OdYJPHzKS8tlWpdEg5BCZuzOiM1nR3KE/edit#slide=id.g7ee75d44f6709dd5_74)
+- [Humanities Data Curation Record](https://github.com/datapraxis/hdcr/blob/master/networkanalysis.md)
