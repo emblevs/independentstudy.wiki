@@ -1,0 +1,1 @@
+![](https://github.com/emblevs/independentstudy/blob/photos/IMG_4041.JPG?raw=true)
