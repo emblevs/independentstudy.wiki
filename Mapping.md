@@ -4,7 +4,7 @@ After georectifying it, and adding lines and wards, you send it to a geoserver w
 
 For a more thorough detailing on how to make maps in QGIS and eventually getting it into Carto and then onto a website, please see this [page](https://github.com/nolauren/workshops/blob/master/qgisgeoref.md). 
 
-###Always Remember:
+### Always Remember:
 * Save your points!
 * Save your project!
 * Don't label things randomly!
