@@ -1,8 +1,8 @@
 ## Mapping is Hard
 
-For how to begin in GQIS see [here](https://github.com/nolauren/workshops/blob/master/qgisgeoref.md).
+After georectifying it, and adding lines and wards, you send it to a geoserver where it is processed and converted into tiles so that Carto can understand what you are trying to tell it. This is a process that can take a while, and was slightly rushed due in part to my undergraduate impatience. 
 
-After georectifying it, and somehow magically adding lines and wards, you send it to a geoserver where it is processed and converted so that Carto can understand what you are trying to tell it. How is that done? Who knows. 
+For a more thorough detailing on how to make maps in QGIS and eventually getting it into Carto and then onto a website, please see this [page](https://github.com/nolauren/workshops/blob/master/qgisgeoref.md). 
 
 ###Always Remember:
 * Save your points!
